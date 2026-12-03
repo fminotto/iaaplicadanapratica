@@ -1,0 +1,11 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "Pare de pedir resume isso."},
+    {"de": 2.5, "ate": 7.3, "fala": "Um resumo genérico é só um texto menor, que você ainda tem que ler."},
+    {"de": 7.3, "ate": 8.4, "fala": "Três pedidos que funcionam."},
+    {"de": 8.4, "ate": 12.8, "fala": "Um: o que eu preciso decidir, e até quando?"},
+    {"de": 12.8, "ate": 17.2, "fala": "Dois: quais números importam, e o que eles dizem?"},
+    {"de": 17.2, "ate": 24.3, "fala": "Três: o que pode dar errado? Cite a página."},
+    {"de": 24.3, "ate": 31, "fala": "Salva pro próximo documento.", "final": true}
+  ]
+}

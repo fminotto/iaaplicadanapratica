@@ -1,0 +1,11 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "A i-á faz o seu trabalho? Faça o teste."},
+    {"de": 2.5, "ate": 3.1, "fala": "Cole a sua semana:"},
+    {"de": 3.1, "ate": 11.3, "fala": "Minhas tarefas da semana são estas. Separe em: a i-á faz, a i-á ajuda, e só eu faço. Uma linha por tarefa."},
+    {"de": 11.3, "ate": 15.0, "fala": "O resultado quase sempre é parecido."},
+    {"de": 15.0, "ate": 24.3, "fala": "Resumos e rascunhos, a i-á faz. Relatórios e apresentações, ela ajuda. Negociar e decidir prioridades continua com você."},
+    {"de": 24.3, "ate": 28.3, "fala": "Ela pega tarefas. O julgamento fica com você."},
+    {"de": 28.3, "ate": 32, "fala": "Manda pro colega que tá com medo da i-á.", "final": true}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "Reunião de uma hora. Ata em trinta segundos."},
+    {"de": 2.5, "ate": 7.3, "fala": "Pegue a transcrição da reunião: do Meet, do Teams ou do Zoom."},
+    {"de": 7.3, "ate": 16.3, "fala": "E cole com este pedido: transforme esta transcrição em ata. Decisões, quem faz o quê até quando, e o que ficou pendente. Máximo uma página."},
+    {"de": 16.3, "ate": 19.6, "fala": "Pronto. As decisões,"},
+    {"de": 19.6, "ate": 22.0, "fala": "quem faz o quê, com prazo,"},
+    {"de": 22.0, "ate": 26.3, "fala": "e o que ainda está pendente."},
+    {"de": 26.3, "ate": 31, "fala": "Manda pra quem sempre fica com a ata.", "final": true}
+  ]
+}

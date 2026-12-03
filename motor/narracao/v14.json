@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "Quarenta minutos pra escrever um imêiu?"},
+    {"de": 2.5, "ate": 5.6, "fala": "Aquele de avisar o cliente que o prazo atrasou."},
+    {"de": 5.6, "ate": 8.3, "fala": "Em vez de enrolar no rascunho,"},
+    {"de": 8.3, "ate": 18.3, "fala": "peça assim: escreva um imêiu avisando o cliente que o prazo atrasou uma semana. Tom firme e educado. Motivo em uma frase, uma alternativa, e o próximo passo. Máximo seis linhas."},
+    {"de": 18.3, "ate": 26.3, "fala": "Trinta segundos depois: a nova data, o motivo, uma alternativa pro cliente, e quando você confirma. Sem pedir desculpa três vezes."},
+    {"de": 26.3, "ate": 32, "fala": "Manda pro colega que diz que não tem tempo.", "final": true}
+  ]
+}

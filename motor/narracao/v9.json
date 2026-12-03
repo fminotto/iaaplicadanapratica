@@ -1,0 +1,12 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "Contrato de trinta páginas pra assinar hoje?"},
+    {"de": 2.5, "ate": 3.1, "fala": "Ache a pegadinha com um prompt só."},
+    {"de": 3.1, "ate": 12.3, "fala": "Revise este contrato do meu lado. Aponte multas, prazos, renovação automática, e o que eu não posso fazer. Cite a cláusula de cada item."},
+    {"de": 12.3, "ate": 16.2, "fala": "O que ela encontra: renovação automática por doze meses,"},
+    {"de": 16.2, "ate": 19.0, "fala": "multa de três mensalidades se você cancelar,"},
+    {"de": 19.0, "ate": 24.3, "fala": "e reajuste anual sem teto. Cada um com a cláusula, pra você conferir."},
+    {"de": 24.3, "ate": 28.3, "fala": "Não substitui o advogado. Mas você chega sabendo o que perguntar."},
+    {"de": 28.3, "ate": 32, "fala": "Manda pra quem vai assinar contrato esse mês.", "final": true}
+  ]
+}

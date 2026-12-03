@@ -1,0 +1,16 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "A i-á guarda tudo que você conta pra ela?"},
+    {"de": 2.5, "ate": 3.6, "fala": "Meia verdade."},
+    {"de": 3.6, "ate": 6.2, "fala": "Suas conversas ficam no histórico até você apagar."},
+    {"de": 6.2, "ate": 8.8, "fala": "Muitos serviços podem usar as conversas pra treinar a i-á."},
+    {"de": 8.8, "ate": 11.3, "fala": "Mas quase todos deixam desligar isso nas configurações."},
+    {"de": 11.3, "ate": 14.0, "fala": "Nunca cole no chat: senhas,"},
+    {"de": 14.0, "ate": 15.4, "fala": "CPF e dados de clientes,"},
+    {"de": 15.4, "ate": 16.8, "fala": "contrato sigiloso,"},
+    {"de": 16.8, "ate": 22.3, "fala": "nem exames e laudos médicos."},
+    {"de": 22.3, "ate": 26.4, "fala": "Faça hoje: desligue o uso das conversas pra treinar o modelo."},
+    {"de": 26.4, "ate": 29.3, "fala": "E use o chat temporário pro que é sensível."},
+    {"de": 29.3, "ate": 33, "fala": "Manda pra quem cola tudo no ChatGPT.", "final": true}
+  ]
+}

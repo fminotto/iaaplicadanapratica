@@ -1,0 +1,14 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.5, "fala": "A i-á inventou seis processos."},
+    {"de": 2.5, "ate": 4.6, "fala": "E alguém acreditou. Nova York, dois mil e vinte e três."},
+    {"de": 4.6, "ate": 7.0, "fala": "Advogados citam seis processos pro juiz."},
+    {"de": 7.0, "ate": 9.4, "fala": "Nenhum existia. O ChatGPT tinha inventado."},
+    {"de": 9.4, "ate": 12.3, "fala": "Resultado: multa de cinco mil dólares."},
+    {"de": 12.3, "ate": 15.8, "fala": "A checagem de dez segundos. Um: copie o número da lei ou do processo."},
+    {"de": 15.8, "ate": 18.4, "fala": "Dois: busque no site oficial, o Planalto ou o tribunal."},
+    {"de": 18.4, "ate": 22.3, "fala": "Três: não achou? Não use."},
+    {"de": 22.3, "ate": 28.3, "fala": "E peça pra i-á: marque com conferir tudo que você não tem certeza, e me dê o link oficial de cada lei."},
+    {"de": 28.3, "ate": 32, "fala": "Manda pro amigo que usa a i-á no trabalho.", "final": true}
+  ]
+}
