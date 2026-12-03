@@ -19,3 +19,12 @@ Os roteiros falados ficam em `narracao/vN.json` (trechos `de`/`ate` na linha do 
 
 Pronúncia: escreva "IA" como "i-á" e "e-mail" como "imêiu" no texto da fala.
 `SEM_NARRACAO=1 node render.mjs v2` renderiza a versão muda original.
+
+## Carrosséis
+
+Cada carrossel é um arquivo `src/cN.js` que define `window.SLIDES` (o HTML de cada slide, mesmo visual dos Reels).
+`src/kit.js` tem as peças reutilizáveis (capa, item, prompt, frase, cta).
+
+    node carrossel.mjs c1                  # gera out/c1/01.png, 02.png... (1080x1350)
+
+Os slides finais ficam em `carrosseis/semana-N/`.
