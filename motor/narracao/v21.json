@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "A i-á pode ser o chefe mais exigente que você já teve."},
+    {"de": 2.9, "ate": 6.1, "fala": "E é exatamente isso que você quer antes da avaliação."},
+    {"de": 6.1, "ate": 15.1, "fala": "Peça assim: aja como meu gestor na avaliação anual. Seja exigente, questione meus números, uma pergunta por vez. No fim, dê nota pra cada resposta, e diga como melhorar."},
+    {"de": 15.1, "ate": 23.1, "fala": "Ela pergunta por que a meta não foi batida, e não aceita desculpa vaga. No fim, dá nota e mostra o que faltou. Curte, comenta e compartilha."},
+    {"de": 23.1, "ate": 29.1, "fala": "Depois, inverta: peça a melhor resposta pra cada pergunta, usando os seus dados, e treine em voz alta."},
+    {"de": 29.1, "ate": 35, "fala": "Qual pergunta da avaliação você mais teme? Responde nos comentários.", "final": true}
+  ]
+}

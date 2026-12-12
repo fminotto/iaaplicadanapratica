@@ -1,4 +1,4 @@
-// Carrossel 14 — Pesquisa com fontes em 10 minutos (semana 3, tema próprio, nível intermediário).
+// Carrossel 19 — Pesquisa com fontes em 10 minutos (semana 3, tema próprio, nível intermediário).
 const {C}=window.__engine, K=window.__kit;
 const S=[];
 const lista=(itens)=>itens.map(([s,c],i)=>`<div class="card" style="display:flex;align-items:center;gap:36px;padding:36px 44px;margin-bottom:26px;border-color:${c}">

@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "Volte das férias com o imêiu já triado."},
+    {"de": 2.9, "ate": 9.1, "fala": "O fluxo: chega um imêiu, e a i-á classifica em urgente, responder, ler ou ignorar. Os urgentes viram um resumo, e os que pedem resposta ganham um rascunho."},
+    {"de": 9.1, "ate": 16.1, "fala": "O prompt: classifique este imêiu em urgente, responder, ler ou ignorar. Urgente é prazo em até quarenta e oito horas, ou pedido do meu gestor."},
+    {"de": 16.1, "ate": 22.1, "fala": "Monte no Power Automate, se a empresa usa Outlook, ou no Zapier ou no Make. Curte, comenta e compartilha."},
+    {"de": 22.1, "ate": 28.1, "fala": "Deixe a i-á só escrever rascunhos, nunca enviar. E confirme com o TI se pode ligar o imêiu da empresa."},
+    {"de": 28.1, "ate": 34, "fala": "Quantos imêius você vai achar na volta? Responde nos comentários.", "final": true}
+  ]
+}

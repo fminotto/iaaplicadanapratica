@@ -1,15 +1,14 @@
-// Carrossel 15 — Volte das férias com a caixa de entrada triada: automação com IA (semana 3, tema próprio, nível avançado).
+// Carrossel 15 — Pare de abrir conversa nova: monte um Projeto (versão em carrossel do Reel 15).
 const {C}=window.__engine, K=window.__kit;
+const lista=(itens)=>itens.map(([s,c],i)=>`<div class="card" style="display:flex;align-items:center;gap:36px;padding:34px 44px;margin-bottom:24px;border-color:${c}">
+   <div style="flex:none;width:96px;height:96px;border-radius:48px;background:${c};display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;color:${C.bg}">${i+1}</div>
+   <div style="font-size:44px;font-weight:700;line-height:1.2">${s}</div></div>`).join('');
+const bloco=(t,itens)=>`<div class="h" style="top:200px;font-size:88px">${t}</div>`+K.abs(470,'',lista(itens));
 const S=[];
-S.push(K.capa('Volte das férias<br>com a caixa de<br>entrada <span class="hl">triada</span>','Um fluxo em que a IA classifica cada e-mail, resume os urgentes e deixa rascunhos prontos.').replace('top:660px','top:700px').replace('top:250px','top:220px'));
-const passos=[['Chega um e-mail',C.gray],['A IA classifica: urgente, responder, ler ou ignorar',C.lime],['Urgente: resumo numa lista pra você',C.blue],['Responder: rascunho salvo, <span style="color:'+C.orange+'">sem enviar</span>',C.orange]];
-S.push(`<div class="h" style="top:200px;font-size:88px">O <span class="hl">fluxo</span></div>`+
-  K.abs(380,'',passos.map(([s,c],i)=>`<div class="card" style="padding:32px 44px;font-size:44px;font-weight:700;line-height:1.2;border-color:${c}">${s}</div>`+(i<passos.length-1?`<div style="text-align:center;font-size:52px;color:${C.gray};line-height:1.1;margin:4px 0">↓</div>`:'')).join('')));
-const ferr=[['Outlook da empresa','Power Automate',C.blue],['Gmail ou Outlook','Zapier ou Make',C.lime]];
-S.push(`<div class="h" style="top:200px;font-size:88px">Onde <span class="hl">montar</span></div>`+
-  K.abs(420,'',ferr.map(([a,b,c])=>`<div class="card" style="padding:40px 48px;margin-bottom:30px;border-color:${c}"><div style="font-size:36px;font-weight:700;color:${C.gray};margin-bottom:10px">${a}</div><div style="font-size:60px;font-weight:800;color:${c}">${b}</div></div>`).join('')+
-  `<div style="margin-top:24px;font-size:42px;font-weight:600;line-height:1.3">Gatilho: "novo e-mail". Depois, a ação de IA da ferramenta com o prompt do próximo slide.</div>`));
-S.push(K.prompt('O prompt de <span class="hl">triagem</span>','"Classifique este e-mail em URGENTE, RESPONDER, LER ou IGNORAR. Urgente: prazo em até 48 h ou pedido do meu gestor. Responda só com a categoria e uma frase de resumo."','Troque a regra de urgente pela sua.',360));
-S.push(K.frase('Rascunho,<br><span style="color:'+C.red+'">nunca envio</span>.','Deixe a IA só escrever rascunhos. E confirme com o TI se a empresa permite ligar o e-mail corporativo a essas ferramentas.',104));
-S.push(K.cta('Manda pra quem<br>vai voltar com<br><span class="hl">300 e-mails</span>','','enviar'));
-window.SLIDES=S; window.TEMA='e-mail no automático';
+S.push(K.capa('Pare de abrir<br><span style="color:'+C.red+'">conversa nova</span>.','Pra trabalho que se repete, monte um Projeto. O passo a passo está nos slides.'));
+S.push(K.frase('Toda vez<br><span style="color:'+C.red+'">do zero</span>.','Quem você é, o modelo do relatório, o tom, os termos da empresa: explicados de novo a cada conversa.'));
+S.push(bloco('O que vai no<br><span class="hl">Projeto</span>',[['<b>Instruções fixas:</b> quem você é, formato e tom',C.lime],['<b>Arquivos:</b> o modelo de relatório e o glossário',C.blue],['<b>Um exemplo</b> que deu certo',C.blue]]));
+S.push(K.prompt('As <span class="hl">instruções</span>','"Sou analista de compras. Todo relatório segue o modelo anexo: resumo em 3 linhas, tabela por fornecedor e riscos. Tom formal. Use os termos do glossário."','Cole em Instruções do Projeto. Cada conversa nova já começa sabendo isso.',360));
+S.push(K.frase('Onde <span class="hl">tem</span>','ChatGPT e Claude: Projetos. Gemini: Gems. Vale pra qualquer tarefa que se repete toda semana.'));
+S.push(K.cta('Qual tarefa você<br>repete <span class="hl">toda<br>semana</span>?','Responde nos comentários.','comentar'));
+window.SLIDES=S; window.TEMA='projetos';
