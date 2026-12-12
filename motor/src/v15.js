@@ -1,5 +1,5 @@
 // Reel 15 — Pare de abrir conversa nova: monte um Projeto (semana 3, gancho "manchete provocadora com virada").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,dmCta,chip}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,dmCta,chip,meioCta,pergunta}=window.__engine;
 const TOTAL=36;
 const ctx='"Sou analista de compras. Use o modelo de relatório da empresa: resumo, tabela por fornecedor e riscos. Tom formal. OTD é entrega no prazo. A meta é 95%…"';
 const files=[[15.6,'Instruções fixas','quem você é, formato e tom',C.lime],[16.9,'modelo-relatorio.docx','o formato da empresa',C.blue],[18.2,'glossario-compras.pdf','os termos da área',C.blue],[19.5,'relatorio-outubro.docx','um exemplo bom',C.blue]];
@@ -21,6 +21,7 @@ window.render=function(t){let h='';
   h+=`<div style="position:absolute;right:70px;top:580px;max-width:820px;padding:34px 44px;border-radius:36px 36px 8px 36px;background:${C.line};font-size:42px;font-weight:600;line-height:1.3;${vis(t,24.5,31.2,30)}">Relatório da semana: OTD 91%, 2 atrasos do Fornecedor B, custo +3%</div>
   <div class="card" style="position:absolute;left:70px;right:70px;top:860px;padding:44px 50px;border-color:${C.lime};font-size:42px;font-weight:500;line-height:1.4;${vis(t,25.6,31.2,30)}">${resp.map((l,i)=>`<div style="margin-bottom:22px;opacity:${clamp(pr(t,26+i*.9,.3))}">${l}</div>`).join('')}</div>
   <div style="position:absolute;left:70px;top:1500px;font-size:28px;color:${C.gray};${vis(t,25,31.2,0)}">Exemplo fictício</div>`;}
- if(t>=31)h+=dmCta(t,31.1,'Manda pro colega<br>que cola o mesmo<br><span class="hl">contexto</span> todo dia',TOTAL+1);
+ if(t>=31)h+=pergunta(t,31.1,'Qual tarefa você<br>repete <span class="hl">toda semana</span>?',TOTAL+1);
+ h+=meioCta(t,22.5,24.1);
  return frame(t,TOTAL,15,h);};
 window.TOTAL=TOTAL;

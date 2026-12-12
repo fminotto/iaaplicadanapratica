@@ -1,10 +1,35 @@
 {
   "segmentos": [
-    {"de": 0, "ate": 2.9, "fala": "O melhor prompt não é você que escreve."},
-    {"de": 2.9, "ate": 6.1, "fala": "É a i-á, depois de te entrevistar."},
-    {"de": 6.1, "ate": 14.1, "fala": "Cole isso: quero um prompt pra tal tarefa. Antes de escrever, me faça cinco perguntas, uma por vez, sobre objetivo, público, formato e exemplos."},
-    {"de": 14.1, "ate": 23.1, "fala": "Ela pergunta pra quem é, o que vão decidir, e pede um exemplo que deu certo. Você só responde."},
-    {"de": 23.1, "ate": 30.1, "fala": "No fim, ela escreve o prompt com campos pra preencher. Salve, e na próxima vez é só trocar os dados."},
-    {"de": 30.1, "ate": 36, "fala": "Manda pra quem ainda escreve prompt do zero.", "final": true}
+    {
+      "de": 0,
+      "ate": 2.9,
+      "fala": "O melhor prompt não é você que escreve."
+    },
+    {
+      "de": 2.9,
+      "ate": 6.1,
+      "fala": "É a i-á, depois de te entrevistar."
+    },
+    {
+      "de": 6.1,
+      "ate": 14.1,
+      "fala": "Cole isso: quero um prompt pra tal tarefa. Antes de escrever, me faça cinco perguntas, uma por vez, sobre objetivo, público, formato e exemplos."
+    },
+    {
+      "de": 14.1,
+      "ate": 23.1,
+      "fala": "Ela pergunta pra quem é, o que vão decidir, e pede um exemplo que deu certo. Você só responde. Curte, comenta e compartilha."
+    },
+    {
+      "de": 23.1,
+      "ate": 30.1,
+      "fala": "No fim, ela escreve o prompt com campos pra preencher. Salve, e na próxima vez é só trocar os dados."
+    },
+    {
+      "de": 30.1,
+      "ate": 36,
+      "fala": "Pra qual tarefa você quer esse prompt? Responde nos comentários.",
+      "final": true
+    }
   ]
 }

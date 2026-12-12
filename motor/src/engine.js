@@ -30,3 +30,12 @@ function dmCta(t,a,html,T){const fly=easeInOut(pr(t,a+1.2,1.4));
   return title(t,a,T-.6,html,520,104)+`<div style="position:absolute;left:${430+fly*300}px;top:${1060-fly*260}px;${pop(t,a+.4)};opacity:${clamp(pr(t,a+.4,.2))*(1-fly)}">${plane()}</div>`;}
 function chip(txt,c,extra=''){return `<span style="display:inline-block;padding:8px 22px;border-radius:999px;background:${c}22;border:3px solid ${c};color:${c};font-weight:700;${extra}">${txt}</span>`;}
 Object.assign(window.__engine,{plane,title,dmCta,chip});
+// CTA do meio (curte, comenta e compartilha) e fecho com pergunta para comentários (semana 3 em diante).
+const heart=(c)=>`<svg width="56" height="56" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="${c}"/></svg>`;
+const balao=(c,s=56)=>`<svg width="${s}" height="${s}" viewBox="0 0 30 25"><path d="M3 2h24a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H11l-6 5v-5H3a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="${c}"/></svg>`;
+function meioCta(t,a,b){if(t<a||t>b)return '';const st=vis(t,a,b,30,.3);
+ return `<div style="position:absolute;left:70px;right:70px;top:1650px;display:flex;align-items:center;justify-content:center;gap:28px;padding:30px 36px;border-radius:999px;background:${C.lime};color:${C.bg};font-size:42px;font-weight:800;white-space:nowrap;${st}">
+  <span style="display:inline-block;transform:scale(${lerp(.6,1,back(pr(t,a+.15,.4)))})">${heart(C.bg)}</span>Curte · comenta · compartilha<span style="display:inline-block;transform:scale(${lerp(.6,1,back(pr(t,a+.35,.4)))})">${balao(C.bg)}</span></div>`;}
+function pergunta(t,a,html,T){return title(t,a,T-.6,html,460,100)+`<div style="position:absolute;left:0;right:0;top:1060px;text-align:center;${pop(t,a+.4)}">${balao(C.lime,220)}</div>`+
+ `<div style="position:absolute;left:70px;right:70px;top:1340px;text-align:center;font-size:50px;font-weight:700;color:${C.gray};${vis(t,a+.9,T-.6,20)}">Responde nos comentários</div>`;}
+Object.assign(window.__engine,{meioCta,pergunta});

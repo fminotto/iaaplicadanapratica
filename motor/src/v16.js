@@ -1,5 +1,5 @@
 // Reel 16 — 5 mil linhas, 3 gráficos, 20 segundos: análise de planilha com a IA rodando código (semana 3, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,dmCta,chip}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,dmCta,chip,meioCta,pergunta}=window.__engine;
 const TOTAL=34;
 const ask='"Esta é a base de vendas de 2026. 1. Limpe datas, duplicados e vazios. 2. Cruze vendas por região e por mês. 3. Aponte o que fugiu do padrão e explique."';
 const code=['df = pd.read_excel("vendas.xlsx")','df = df.drop_duplicates().dropna()','df.groupby(["regiao","mes"])["valor"].sum()','# anomalia: queda maior que 2 desvios'];
@@ -27,6 +27,7 @@ window.render=function(t){let h='';
   [['Peça: "mostre o código e quantas linhas sobraram depois da limpeza"',19.8],['Confira 1 total na mão, na planilha original',21.6]].forEach(([s,a],i)=>{h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${660+i*330}px;display:flex;align-items:center;gap:36px;padding:44px 48px;border-color:${C.lime};${vis(t,a,26.2,40)}"><div style="flex:none;width:96px;height:96px;border-radius:48px;background:${C.lime};display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;color:${C.bg}">${i+1}</div><div style="font-size:48px;font-weight:700;line-height:1.2">${s}</div></div>`;});}
  if(t>=26&&t<29.2){h+=title(t,26.1,29.2,'Dado de cliente?',400,104);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:620px;padding:50px;border-color:${C.orange};font-size:52px;font-weight:700;line-height:1.25;${vis(t,26.4,29.2,30)}">Só na conta corporativa <span style="color:${C.orange}">aprovada pela empresa</span>.</div>`;}
- if(t>=29)h+=dmCta(t,29.1,'Manda pra quem<br>monta o <span class="hl">relatório<br>mensal</span>',TOTAL+1);
+ if(t>=29)h+=pergunta(t,29.1,'Que planilha você<br>entregaria pra <span class="hl">IA analisar</span>?',TOTAL+1);
+ h+=meioCta(t,17.5,19.1);
  return frame(t,TOTAL,16,h);};
 window.TOTAL=TOTAL;

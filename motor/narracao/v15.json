@@ -1,10 +1,35 @@
 {
   "segmentos": [
-    {"de": 0, "ate": 2.9, "fala": "Pare de abrir conversa nova no ChatGPT."},
-    {"de": 2.9, "ate": 6.1, "fala": "Pra trabalho que se repete, monte um projeto."},
-    {"de": 6.1, "ate": 14.1, "fala": "Sem projeto, toda vez você explica de novo: quem você é, o modelo do relatório, o tom, e os termos da empresa."},
-    {"de": 14.1, "ate": 24.1, "fala": "No projeto, isso fica salvo uma vez só: as instruções fixas e os arquivos de referência, como o modelo de relatório e o glossário. O Claude e o Gemini têm o mesmo recurso."},
-    {"de": 24.1, "ate": 31.1, "fala": "Aí você só cola os números da semana, e a resposta já vem no formato da empresa."},
-    {"de": 31.1, "ate": 36, "fala": "Manda pro colega que cola o mesmo contexto todo dia.", "final": true}
+    {
+      "de": 0,
+      "ate": 2.9,
+      "fala": "Pare de abrir conversa nova no ChatGPT."
+    },
+    {
+      "de": 2.9,
+      "ate": 6.1,
+      "fala": "Pra trabalho que se repete, monte um projeto."
+    },
+    {
+      "de": 6.1,
+      "ate": 14.1,
+      "fala": "Sem projeto, toda vez você explica de novo: quem você é, o modelo do relatório, o tom, e os termos da empresa."
+    },
+    {
+      "de": 14.1,
+      "ate": 24.1,
+      "fala": "No projeto, isso fica salvo uma vez só: as instruções fixas e os arquivos de referência, como o modelo de relatório e o glossário. O Claude e o Gemini têm o mesmo recurso. Curte, comenta e compartilha."
+    },
+    {
+      "de": 24.1,
+      "ate": 31.1,
+      "fala": "Aí você só cola os números da semana, e a resposta já vem no formato da empresa."
+    },
+    {
+      "de": 31.1,
+      "ate": 36,
+      "fala": "Qual tarefa você repete toda semana? Responde nos comentários.",
+      "final": true
+    }
   ]
 }

@@ -1,10 +1,35 @@
 {
   "segmentos": [
-    {"de": 0, "ate": 2.9, "fala": "Essa tarefa de duas horas virou um botão."},
-    {"de": 2.9, "ate": 8.1, "fala": "Toda segunda, juntar doze abas de filiais numa planilha só, na mão."},
-    {"de": 8.1, "ate": 16.1, "fala": "Peça pra i-á: escreva uma macro vê bê á que junte as abas Filial um a Filial doze numa aba Consolidado, com o nome da filial na primeira coluna, e explique cada parte."},
-    {"de": 16.1, "ate": 23.1, "fala": "Cole no editor do Excel e rode. No Excel na web, peça um ófis script."},
-    {"de": 23.1, "ate": 30.1, "fala": "Antes, três cuidados: teste numa cópia, confira o total de linhas, e salve como arquivo com macro."},
-    {"de": 30.1, "ate": 36, "fala": "Manda pra quem junta planilha toda segunda.", "final": true}
+    {
+      "de": 0,
+      "ate": 2.9,
+      "fala": "Essa tarefa de duas horas virou um botão."
+    },
+    {
+      "de": 2.9,
+      "ate": 8.1,
+      "fala": "Toda segunda, juntar doze abas de filiais numa planilha só, na mão."
+    },
+    {
+      "de": 8.1,
+      "ate": 16.1,
+      "fala": "Peça pra i-á: escreva uma macro vê bê á que junte as abas Filial um a Filial doze numa aba Consolidado, com o nome da filial na primeira coluna, e explique cada parte."
+    },
+    {
+      "de": 16.1,
+      "ate": 23.1,
+      "fala": "Cole no editor do Excel e rode. No Excel na web, peça um ófis script. Curte, comenta e compartilha."
+    },
+    {
+      "de": 23.1,
+      "ate": 30.1,
+      "fala": "Antes, três cuidados: teste numa cópia, confira o total de linhas, e salve como arquivo com macro."
+    },
+    {
+      "de": 30.1,
+      "ate": 36,
+      "fala": "Qual tarefa do Excel você quer virar um botão? Responde nos comentários.",
+      "final": true
+    }
   ]
 }

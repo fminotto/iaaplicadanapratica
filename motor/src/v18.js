@@ -1,5 +1,5 @@
 // Reel 18 — Essa tarefa de 2 horas virou um botão: macro VBA escrita pela IA (semana 3, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,dmCta,chip}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,dmCta,chip,meioCta,pergunta}=window.__engine;
 const TOTAL=36;
 const ask='"Escreva uma macro VBA que junte as abas Filial 1 a Filial 12 numa aba Consolidado, com o nome da filial na primeira coluna. Explique cada parte em comentários."';
 const vba=["Sub Consolidar()","  ' cria a aba Consolidado","  For Each aba In Worksheets","    If aba.Name Like \"Filial*\" Then","      ' copia as linhas e anota a filial","  Next aba","End Sub"];
@@ -24,6 +24,7 @@ window.render=function(t){let h='';
   h+=`<div style="position:absolute;left:70px;top:1500px;font-size:28px;color:${C.gray};${vis(t,17,23.2,0)}">Exemplo fictício</div>`;}
  if(t>=23&&t<30.2){h+=title(t,23.1,30.2,'Antes, <span style="color:'+C.red+'">3 cuidados</span>',360,104);
   cuid.forEach(([a,s],i)=>{h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${600+i*240}px;display:flex;align-items:center;gap:36px;padding:40px 48px;border-color:${C.orange};${vis(t,a,30.2,40)}"><div style="flex:none;width:96px;height:96px;border-radius:48px;background:${C.orange};display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;color:${C.bg}">${i+1}</div><div style="font-size:50px;font-weight:700;line-height:1.2">${s}</div></div>`;});}
- if(t>=30)h+=dmCta(t,30.1,'Manda pra quem<br>junta planilha<br><span class="hl">toda segunda</span>',TOTAL+1);
+ if(t>=30)h+=pergunta(t,30.1,'Qual tarefa do Excel<br>você quer virar<br><span class="hl">um botão</span>?',TOTAL+1);
+ h+=meioCta(t,21.5,23.1);
  return frame(t,TOTAL,18,h);};
 window.TOTAL=TOTAL;

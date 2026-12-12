@@ -1,10 +1,35 @@
 {
   "segmentos": [
-    {"de": 0, "ate": 2.9, "fala": "Cinco mil linhas, três gráficos, vinte segundos."},
-    {"de": 2.9, "ate": 9.1, "fala": "Envie a planilha pro ChatGPT ou pro Claude, e peça: limpe datas, duplicados e vazios. Cruze vendas por região e por mês. E aponte o que fugiu do padrão."},
-    {"de": 9.1, "ate": 19.1, "fala": "Ela não chuta: escreve e roda código pra fazer as contas, monta os gráficos, e mostra onde está a anomalia. Aqui, o Sul caiu trinta e oito por cento em outubro."},
-    {"de": 19.1, "ate": 26.1, "fala": "Antes de apresentar, peça pra ver o código e quantas linhas sobraram depois da limpeza. E confira um total na mão."},
-    {"de": 26.1, "ate": 29.1, "fala": "Dado de cliente, só na conta aprovada pela empresa."},
-    {"de": 29.1, "ate": 34, "fala": "Manda pra quem monta o relatório mensal.", "final": true}
+    {
+      "de": 0,
+      "ate": 2.9,
+      "fala": "Cinco mil linhas, três gráficos, vinte segundos."
+    },
+    {
+      "de": 2.9,
+      "ate": 9.1,
+      "fala": "Envie a planilha pro ChatGPT ou pro Claude, e peça: limpe datas, duplicados e vazios. Cruze vendas por região e por mês. E aponte o que fugiu do padrão."
+    },
+    {
+      "de": 9.1,
+      "ate": 19.1,
+      "fala": "Ela não chuta: escreve e roda código pra fazer as contas, monta os gráficos, e mostra onde está a anomalia. Aqui, o Sul caiu trinta e oito por cento em outubro. Curte, comenta e compartilha."
+    },
+    {
+      "de": 19.1,
+      "ate": 26.1,
+      "fala": "Antes de apresentar, peça pra ver o código e quantas linhas sobraram depois da limpeza. E confira um total na mão."
+    },
+    {
+      "de": 26.1,
+      "ate": 29.1,
+      "fala": "Dado de cliente, só na conta aprovada pela empresa."
+    },
+    {
+      "de": 29.1,
+      "ate": 34,
+      "fala": "Que planilha você entregaria pra i-á analisar? Responde nos comentários.",
+      "final": true
+    }
   ]
 }
