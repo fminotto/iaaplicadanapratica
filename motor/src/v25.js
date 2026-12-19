@@ -5,7 +5,7 @@ const ask='"Resuma esta mensagem em 3 linhas: o que a pessoa quer, até quando, 
 const onda=(t,n=34)=>Array.from({length:n},(_,i)=>`<i style="display:inline-block;width:10px;margin:0 3px;border-radius:5px;background:${C.lime};height:${18+Math.abs(Math.sin(i*1.7+t*3))*60}px"></i>`).join('');
 const linhas=[['Quer','o orçamento revisado'],['Prazo','sexta'],['Você responde','se dá pra incluir o frete']];
 window.render=function(t){let h='';
- if(t<3){h+=title(t,.05,3,'Áudio de<br>5 minutos.<br><span class="hl">3 linhas</span>.',280,116);
+ if(t<3){h+=title(t,.05,3,'<span class="hl">WhatsApp:</span><br>áudio de 5 minutos.<br><span class="hl">3 linhas</span>.',280,104);
   const m=easeInOut(pr(t,1.3,.6));
   h+=`<div style="position:absolute;left:70px;right:70px;top:860px;padding:34px 40px;border-radius:36px 36px 36px 8px;background:${C.card};border:3px solid ${C.line};display:flex;align-items:center;gap:20px;opacity:${1-m};${vis(t,.2,null,20,.25)}"><span style="font-size:56px;color:${C.lime}">▶</span><span style="flex:1;display:flex;align-items:center;height:90px;overflow:hidden">${onda(t)}</span><span style="font-size:38px;font-weight:700;color:${C.gray}">5:12</span></div>`;
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:860px;padding:38px 46px;border-color:${C.lime};opacity:${m};transform:translateY(${(1-m)*30}px)">${linhas.map(([a,b])=>`<div style="font-size:42px;font-weight:600;line-height:1.5"><span style="color:${C.lime};font-weight:800">${a}:</span> ${b}</div>`).join('')}</div>`;}

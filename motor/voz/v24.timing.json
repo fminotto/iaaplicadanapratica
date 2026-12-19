@@ -1,58 +1,58 @@
 {
- "total": 33.242,
+ "total": 34.308,
  "mapa": [
   [
    0.0,
    0.0
   ],
   [
-   2.97,
+   3.96,
    2.9
   ],
   [
-   6.227,
+   7.219,
    8.1
   ],
   [
-   18.5,
+   19.439,
    17.1
   ],
   [
-   22.711,
+   23.682,
    23.1
   ],
   [
-   28.522,
+   29.588,
    29.1
   ],
   [
-   33.242,
+   34.308,
    35
   ]
  ],
  "falas": [
   [
    0.12,
-   "Sua mensagem de fim de ano parece corrente?"
+   "ChatGPT pra mensagem de fim de ano que não parece corrente."
   ],
   [
-   3.09,
+   4.08,
    "O segredo é uma lembrança real de cada pessoa."
   ],
   [
-   6.347,
+   7.339,
    "Peça assim: escreva mensagens curtas de boas festas. Pra cada pessoa, use o que eu lembro dela, e o que fizemos juntos este ano. No máximo três linhas, sem clichê de Natal."
   ],
   [
-   18.62,
+   19.559,
    "Sai uma mensagem diferente pra equipe, pro cliente e pro chefe."
   ],
   [
-   22.831,
+   23.802,
    "Leia em voz alta. Se não soa como você, peça: mais curto, do meu jeito."
   ],
   [
-   28.642,
+   29.708,
    "Manda pra quem vai escrever a mensagem da equipe."
   ]
  ]

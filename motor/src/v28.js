@@ -5,7 +5,7 @@ const ask='"Aqui estão minhas anotações do ano: [COLE]. Monte uma retrospecti
 const soltas=['reunião cliente X — fechou?','relatório Q2 enviado','"migração feita!!"','treinei 2 pessoas novas','prazo do projeto Y'];
 const entregas=[['Migração do sistema','3 semanas antes do prazo'],['Relatório trimestral','4 entregas, 0 atraso'],['2 pessoas treinadas','as duas já tocam projetos']];
 window.render=function(t){let h='';
- if(t<3){h+=title(t,.05,3,'Seu ano de<br>trabalho em<br><span class="hl">5 minutos</span>.',270,112);
+ if(t<3){h+=title(t,.05,3,'ChatGPT, Gemini<br>ou Claude: seu ano<br>em <span class="hl">5 minutos</span>.',270,96);
   const m=easeInOut(pr(t,1.5,.6));
   soltas.forEach((s,i)=>{h+=`<div style="position:absolute;left:${90+(i%2)*240}px;top:${780+i*120}px;transform:rotate(${(i%2?3:-3)}deg);padding:20px 30px;border-radius:18px;background:${C.card};border:2px dashed ${C.gray};font-size:34px;font-weight:600;color:${C.gray};opacity:${(1-m)*clamp(pr(t,.2+i*.15,.2))}">${s}</div>`;});
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:800px;padding:36px 44px;border-color:${C.lime};opacity:${m};transform:translateY(${(1-m)*30}px)">${entregas.map(([a,b])=>`<div style="margin:10px 0"><div style="font-size:42px;font-weight:800">${a}</div><div style="font-size:34px;font-weight:600;color:${C.lime}">${b}</div></div>`).join('')}</div>`;}

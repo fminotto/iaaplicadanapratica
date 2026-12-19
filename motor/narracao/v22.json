@@ -3,17 +3,17 @@
     {
       "de": 0,
       "ate": 2.9,
-      "fala": "Dá pra saber se um texto foi escrito por i-á?"
+      "fala": "Detector de i-á: até a OpenAI desistiu do dela."
     },
     {
       "de": 2.9,
       "ate": 9.1,
-      "fala": "Mito. O detector erra, e erra feio: marca como i-á um texto que uma pessoa escreveu."
+      "fala": "Dá pra saber se um texto foi escrito por i-á? Mito. O detector erra, e erra feio: marca como i-á um texto que uma pessoa escreveu."
     },
     {
       "de": 9.1,
       "ate": 15.1,
-      "fala": "Até a OpenAI desistiu. Ela tirou do ar o próprio detector em dois mil e vinte e três, por baixa precisão."
+      "fala": "A OpenAI tirou o próprio detector do ar em dois mil e vinte e três, por baixa precisão."
     },
     {
       "de": 15.1,

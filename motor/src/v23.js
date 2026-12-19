@@ -4,8 +4,8 @@ const TOTAL=35;
 const tres=[['Resposta automática',C.lime],['Passagem de bastão pro colega',C.blue],['Lista do que fechar antes de sair',C.orange]];
 const ask='"Vou sair de férias de [DATA] a [DATA]. Minhas pendências: [COLE]. Escreva: 1) a resposta automática, curta, com quem procurar; 2) um e-mail de passagem pro [COLEGA], com status e próximo passo de cada item; 3) o que eu preciso fechar antes de sair."';
 window.render=function(t){let h='';
- if(t<3){h+=title(t,.05,3,'Isso levou<br><span class="hl">40 segundos</span>.',300,120);
-  tres.forEach(([s,c],i)=>{const a=.25+i*.3;h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${760+i*190}px;padding:34px 44px;display:flex;align-items:center;gap:28px;font-size:44px;font-weight:700;border-color:${c};${vis(t,a,null,20,.25)}"><span style="flex:none;width:64px;height:64px;border-radius:32px;background:${c};color:${C.bg};display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:900;${pop(t,a+.3,.3)}">✓</span>${s}</div>`;});}
+ if(t<3){h+=title(t,.05,3,'ChatGPT, Gemini<br>ou Claude:<br><span class="hl">40 segundos</span>.',280,104);
+  tres.forEach(([s,c],i)=>{const a=.25+i*.3;h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${780+i*190}px;padding:34px 44px;display:flex;align-items:center;gap:28px;font-size:44px;font-weight:700;border-color:${c};${vis(t,a,null,20,.25)}"><span style="flex:none;width:64px;height:64px;border-radius:32px;background:${c};color:${C.bg};display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:900;${pop(t,a+.3,.3)}">✓</span>${s}</div>`;});}
  if(t>=2.8&&t<6.2){h+=title(t,2.9,6.2,'Saindo de férias?<br><span class="hl">Um prompt</span><br>faz as 3.',380,112);}
  if(t>=6&&t<16.2){h+=title(t,6.1,16.2,'Peça <span class="hl">assim:</span>',300,110);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:500px;padding:50px;border-color:${C.lime};font-size:44px;font-weight:500;line-height:1.4;${vis(t,6.4,16.2,40)}">${typed(ask,t,6.6,30)}${caret(t)}</div>`;}

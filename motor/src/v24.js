@@ -4,7 +4,7 @@ const TOTAL=35;
 const ask='"Escreva mensagens curtas de boas festas, em tom profissional e próximo. Pra cada pessoa, use o que eu lembro dela: [NOME: o que fizemos juntos este ano]. Máximo 3 linhas, sem clichê de Natal."';
 const ex=[['Equipe','"Ano puxado, e vocês seguraram o fechamento de março sem perder o humor. Obrigado. Boas festas!"',C.lime],['Cliente','"Obrigado pela parceria no projeto do novo site. Que 2027 venha com o mesmo ritmo."',C.blue]];
 window.render=function(t){let h='';
- if(t<3){h+=title(t,.05,3,'Sua mensagem<br>parece <span style="color:'+C.red+'">corrente</span>?',290,110);
+ if(t<3){h+=title(t,.05,3,'<span class="hl">ChatGPT</span> pra mensagem<br>que não parece<br><span style="color:'+C.red+'">corrente</span>.',270,96);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:700px;padding:38px 46px;border-color:${C.red};font-size:40px;font-weight:600;line-height:1.3;${vis(t,.25,null,20,.25)}"><div style="margin-bottom:14px;font-size:28px">${chip('CORRENTE',C.red)}</div>"Desejamos a todos um Feliz Natal e um próspero Ano Novo!"</div>`;
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:1110px;padding:38px 46px;border-color:${C.lime};font-size:40px;font-weight:600;line-height:1.3;${vis(t,.7,null,20,.25)}"><div style="margin-bottom:14px;font-size:28px">${chip('PESSOAL',C.lime)}</div>"Ana, obrigado por segurar o fechamento de março comigo. Boas festas!"</div>`;}
  if(t>=2.8&&t<8.2){h+=title(t,2.9,8.2,'O segredo:<br><span class="hl">1 lembrança real</span><br>de cada pessoa.',380,108);}

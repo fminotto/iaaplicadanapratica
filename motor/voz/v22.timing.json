@@ -1,58 +1,58 @@
 {
- "total": 34.198,
+ "total": 35.991,
  "mapa": [
   [
    0.0,
    0.0
   ],
   [
-   2.831,
+   3.752,
    2.9
   ],
   [
-   9.013,
+   12.648,
    9.1
   ],
   [
-   16.285,
+   18.093,
    15.1
   ],
   [
-   23.114,
+   25.0,
    21.1
   ],
   [
-   29.478,
+   31.271,
    28.1
   ],
   [
-   34.198,
+   35.991,
    34
   ]
  ],
  "falas": [
   [
    0.12,
-   "Dá pra saber se um texto foi escrito por i-á?"
+   "Detector de i-á: até a OpenAI desistiu do dela."
   ],
   [
-   2.951,
-   "Mito. O detector erra, e erra feio: marca como i-á um texto que uma pessoa escreveu."
+   3.872,
+   "Dá pra saber se um texto foi escrito por i-á? Mito. O detector erra, e erra feio: marca como i-á um texto que uma pessoa escreveu."
   ],
   [
-   9.133,
-   "Até a OpenAI desistiu. Ela tirou do ar o próprio detector em dois mil e vinte e três, por baixa precisão."
+   12.768,
+   "A OpenAI tirou o próprio detector do ar em dois mil e vinte e três, por baixa precisão."
   ],
   [
-   16.405,
+   18.213,
    "Quem mais leva falso positivo: texto curto, texto formal, e quem escreve fora da língua materna."
   ],
   [
-   23.234,
+   25.12,
    "O que funciona: olhar o histórico de versões do documento, e pedir pra pessoa explicar o que escreveu."
   ],
   [
-   29.598,
+   31.391,
    "Manda pro colega que jura que reconhece texto de i-á."
   ]
  ]
