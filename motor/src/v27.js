@@ -1,5 +1,5 @@
 // Reel 27 — Metas de 2027 que saem do papel: a IA quebra a meta em plano semanal (semana 4, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=35;
 const ask='"Minha meta pra 2027: [META]. Tenho [X] horas por semana. Quebre em metas por trimestre e na tarefa de cada semana do 1º trimestre. Diga como medir o progresso e o que fazer se eu atrasar uma semana."';
 const sem=['Sem 1: escolher os 12 títulos','Sem 2: 20 páginas por dia','Sem 3: 1º livro até domingo','Sem 4: revisar o ritmo'];
@@ -16,7 +16,6 @@ window.render=function(t){let h='';
   h+=`<div style="position:absolute;left:70px;right:70px;top:1330px;font-size:30px;color:${C.gray};${vis(t,18,22.2,10)}">exemplo fictício</div>`;}
  if(t>=22&&t<28.2){h+=title(t,22.1,28.2,'Hoje mesmo',330,112);
   [['Ponha as 13 primeiras semanas na agenda',C.lime,22.7],['Todo domingo: "atrasei, replaneje"',C.blue,23.9]].forEach(([s,c,a],i)=>{h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${580+i*280}px;padding:44px 50px;border-color:${c};font-size:48px;font-weight:700;line-height:1.25;${vis(t,a,28.2,30)}">${s}</div>`;});}
- if(t>=28)h+=pergunta(t,28.1,'Qual a sua<br>meta número 1<br>pra <span class="hl">2027</span>?',TOTAL+1);
- h+=meioCta(t,20.6,22.1);
+ if(t>=28)h+=fecho(t,28.1,"<span class='hl'>Salva</span> pra montar<br>seu plano antes<br>de 1º de janeiro.",TOTAL+1,"salvar");
  return frame(t,TOTAL,27,h);};
 window.TOTAL=TOTAL;

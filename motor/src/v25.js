@@ -1,5 +1,5 @@
 // Reel 25 — Áudio de 5 minutos no WhatsApp virou 3 linhas (semana 4, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=34;
 const ask='"Resuma esta mensagem em 3 linhas: o que a pessoa quer, até quando, e o que eu preciso responder."';
 const onda=(t,n=34)=>Array.from({length:n},(_,i)=>`<i style="display:inline-block;width:10px;margin:0 3px;border-radius:5px;background:${C.lime};height:${18+Math.abs(Math.sin(i*1.7+t*3))*60}px"></i>`).join('');
@@ -17,7 +17,6 @@ window.render=function(t){let h='';
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:640px;padding:46px 50px;border-color:${C.lime};${vis(t,17.6,23.2,30)}">${linhas.map(([a,b])=>`<div style="font-size:46px;font-weight:600;line-height:1.6"><span style="color:${C.lime};font-weight:800">${a}:</span> ${b}</div>`).join('')}<div style="margin-top:14px;font-size:30px;color:${C.gray}">exemplo fictício</div></div>`;}
  if(t>=23&&t<28.2){h+=title(t,23.1,28.2,'Serve também pra',330,104);
   [['Reunião gravada',C.blue,23.6],['Aula',C.orange,24.2],['Podcast',C.purple,24.8]].forEach(([s,c,a],i)=>{h+=`<div style="position:absolute;left:70px;top:${600+i*170}px;font-size:56px;${pop(t,a)}">${chip(s,c)}</div>`;});}
- if(t>=28)h+=pergunta(t,28.1,'Qual o áudio<br>mais longo que<br>você <span class="hl">já recebeu</span>?',TOTAL+1);
- h+=meioCta(t,21.6,23.1);
+ if(t>=28)h+=fecho(t,28.1,"Manda pro amigo<br>que só manda<br><span class='hl'>áudio de 5 minutos</span>.",TOTAL+1,"enviar");
  return frame(t,TOTAL,25,h);};
 window.TOTAL=TOTAL;

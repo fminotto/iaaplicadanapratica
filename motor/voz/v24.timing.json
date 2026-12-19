@@ -1,32 +1,32 @@
 {
- "total": 35.696,
+ "total": 33.242,
  "mapa": [
   [
    0.0,
    0.0
   ],
   [
-   2.896,
+   2.97,
    2.9
   ],
   [
-   6.175,
+   6.227,
    8.1
   ],
   [
-   18.44,
+   18.5,
    17.1
   ],
   [
-   24.981,
+   22.711,
    23.1
   ],
   [
-   30.895,
+   28.522,
    29.1
   ],
   [
-   35.696,
+   33.242,
    35
   ]
  ],
@@ -36,24 +36,24 @@
    "Sua mensagem de fim de ano parece corrente?"
   ],
   [
-   3.016,
+   3.09,
    "O segredo é uma lembrança real de cada pessoa."
   ],
   [
-   6.295,
+   6.347,
    "Peça assim: escreva mensagens curtas de boas festas. Pra cada pessoa, use o que eu lembro dela, e o que fizemos juntos este ano. No máximo três linhas, sem clichê de Natal."
   ],
   [
-   18.56,
-   "Sai uma mensagem diferente pra equipe, pro cliente e pro chefe. Curte, comenta e compartilha."
+   18.62,
+   "Sai uma mensagem diferente pra equipe, pro cliente e pro chefe."
   ],
   [
-   25.101,
+   22.831,
    "Leia em voz alta. Se não soa como você, peça: mais curto, do meu jeito."
   ],
   [
-   31.015,
-   "Pra quem você vai mandar a sua? Responde nos comentários."
+   28.642,
+   "Manda pra quem vai escrever a mensagem da equipe."
   ]
  ]
 }

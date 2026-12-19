@@ -1,5 +1,5 @@
 // Reel 21 — A IA pode ser o chefe mais exigente: ensaio da avaliação anual (semana 3, gancho "manchete provocadora com virada").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=35;
 const ask='"Aja como meu gestor na avaliação anual. Seja exigente, questione meus números, uma pergunta por vez. No fim, dê nota de 0 a 10 pra cada resposta e diga como melhorar."';
 const conv=[[15.5,'ia','Por que a meta de vendas ficou em 82%?'],[16.8,'eu','O fornecedor atrasou 2 meses.'],[18.1,'ia','E o que você fez pra compensar?'],[19.6,'nota','Nota 6/10: faltou mostrar a ação que você tomou.']];
@@ -14,7 +14,6 @@ window.render=function(t){let h='';
  if(t>=23&&t<29.2){h+=title(t,23.1,29.2,'Depois,<br><span class="hl">inverta</span>.',330,116);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:700px;padding:50px;border-color:${C.lime};font-size:48px;font-weight:500;line-height:1.4;${vis(t,23.5,29.2,30)}">"Agora escreva a melhor resposta pra cada pergunta, usando os meus dados."</div>
   <div style="position:absolute;left:70px;top:1130px;font-size:44px;${pop(t,26)}">${chip('Treine em voz alta',C.lime)}</div>`;}
- if(t>=29)h+=pergunta(t,29.1,'Qual pergunta da<br>avaliação você<br><span class="hl">mais teme</span>?',TOTAL+1);
- h+=meioCta(t,21.6,23.1);
+ if(t>=29)h+=fecho(t,29.1,"Manda pro colega<br>que tem <span class='hl'>avaliação<br>esse mês</span>.",TOTAL+1,"enviar");
  return frame(t,TOTAL,21,h);};
 window.TOTAL=TOTAL;

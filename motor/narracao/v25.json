@@ -1,10 +1,35 @@
 {
   "segmentos": [
-    {"de": 0, "ate": 2.9, "fala": "Áudio de cinco minutos. Três linhas."},
-    {"de": 2.9, "ate": 10.1, "fala": "Primeiro, tenha o texto do áudio: ative a transcrição de mensagens de voz nas configurações do WhatsApp, e copie."},
-    {"de": 10.1, "ate": 17.1, "fala": "Cole na i-á e peça: resuma em três linhas. O que a pessoa quer, até quando, e o que eu preciso responder."},
-    {"de": 17.1, "ate": 23.1, "fala": "Volta assim: quer o orçamento revisado, até sexta, e você responde se dá pra incluir o frete. Curte, comenta e compartilha."},
-    {"de": 23.1, "ate": 28.1, "fala": "Serve também pra reunião gravada, aula e podcast."},
-    {"de": 28.1, "ate": 34, "fala": "Qual o áudio mais longo que você já recebeu? Responde nos comentários.", "final": true}
+    {
+      "de": 0,
+      "ate": 2.9,
+      "fala": "Áudio de cinco minutos. Três linhas."
+    },
+    {
+      "de": 2.9,
+      "ate": 10.1,
+      "fala": "Primeiro, tenha o texto do áudio: ative a transcrição de mensagens de voz nas configurações do WhatsApp, e copie."
+    },
+    {
+      "de": 10.1,
+      "ate": 17.1,
+      "fala": "Cole na i-á e peça: resuma em três linhas. O que a pessoa quer, até quando, e o que eu preciso responder."
+    },
+    {
+      "de": 17.1,
+      "ate": 23.1,
+      "fala": "Volta assim: quer o orçamento revisado, até sexta, e você responde se dá pra incluir o frete."
+    },
+    {
+      "de": 23.1,
+      "ate": 28.1,
+      "fala": "Serve também pra reunião gravada, aula e podcast."
+    },
+    {
+      "de": 28.1,
+      "ate": 34,
+      "fala": "Manda pro amigo que só manda áudio de cinco minutos.",
+      "final": true
+    }
   ]
 }

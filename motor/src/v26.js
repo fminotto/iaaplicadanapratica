@@ -1,6 +1,6 @@
 // Reel 26 — Caso real: jornais publicaram uma lista de livros inventada pela IA (semana 4, gancho "manchete provocadora com virada").
 // Fonte: NPR, 20/05/2025 — https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=35;
 const lista=[['Tidewater Dreams','Isabel Allende',1],['Dandelion Wine','Ray Bradbury',0],['The Rainmakers','Percival Everett',1],['Bonjour Tristesse','Françoise Sagan',0]];
 window.render=function(t){let h='';
@@ -15,7 +15,6 @@ window.render=function(t){let h='';
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:760px;padding:50px;font-size:52px;font-weight:700;line-height:1.3;${vis(t,15.8,21.2,30)}">usou IA e <span style="color:${C.red}">não conferiu</span>.<div style="margin-top:20px;font-size:32px;font-weight:600;color:${C.gray}">Fonte: NPR, 20/05/2025</div></div>`;}
  if(t>=21&&t<29.2){h+=title(t,21.1,29.2,'A checagem de<br><span class="hl">10 segundos</span>',330,108);
   [['Busque título + autor',C.lime,21.8],['Não achou em livraria nem na editora?',C.orange,22.9],['Não existe.',C.red,24]].forEach(([s,c,a],i)=>{h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${640+i*220}px;padding:38px 46px;border-color:${c};font-size:48px;font-weight:700;${vis(t,a,29.2,26)}">${s}</div>`;});}
- if(t>=29)h+=pergunta(t,29.1,'Você confere<br>o que a IA<br><span class="hl">te passa</span>?',TOTAL+1);
- h+=meioCta(t,19.6,21.1);
+ if(t>=29)h+=fecho(t,29.1,"Manda pro amigo<br>que copia a IA<br><span class='hl'>sem conferir</span>.",TOTAL+1,"enviar");
  return frame(t,TOTAL,26,h);};
 window.TOTAL=TOTAL;

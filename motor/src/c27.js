@@ -7,5 +7,5 @@ S.push(K.prompt('O <span class="hl">pedido</span>','"Minha meta pra 2027: [META]
 const tri=[['T1','3 livros',C.lime],['T2','3 livros',C.blue],['T3','3 livros',C.orange],['T4','3 livros',C.purple]];
 S.push(`<div class="h" style="top:200px;font-size:88px">Ler 12 livros<br>vira <span class="hl">isto</span></div>`+K.abs(500,'display:grid;grid-template-columns:1fr 1fr;gap:28px',tri.map(([a,b,c])=>`<div class="card" style="padding:36px;border-color:${c}"><div style="font-size:72px;font-weight:900;color:${c}">${a}</div><div style="font-size:44px;font-weight:700">${b}</div></div>`).join(''))+K.abs(1020,'font-size:40px;font-weight:600;line-height:1.3','Semana 1: escolher os 12 títulos. Semana 2: 20 páginas por dia.<div style="margin-top:12px;font-size:30px;color:'+C.gray+'">Exemplo fictício.</div>'));
 S.push(K.frase('Hoje <span class="hl">mesmo</span>','Ponha as 13 primeiras semanas na agenda. Todo domingo, peça: "atrasei, replaneje".',116));
-S.push(K.cta('Qual a sua<br>meta número 1<br>pra <span class="hl">2027</span>?','Responde nos comentários.','comentar'));
+S.push(K.cta('<span class="hl">Salva</span> pra montar<br>seu plano antes<br>de 1º de janeiro.','','salvar'));
 window.SLIDES=S; window.TEMA='metas 2027';

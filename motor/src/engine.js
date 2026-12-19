@@ -39,3 +39,9 @@ function meioCta(t,a,b){if(t<a||t>b)return '';const st=vis(t,a,b,30,.3);
 function pergunta(t,a,html,T){return title(t,a,T-.6,html,460,100)+`<div style="position:absolute;left:0;right:0;top:1060px;text-align:center;${pop(t,a+.4)}">${balao(C.lime,220)}</div>`+
  `<div style="position:absolute;left:70px;right:70px;top:1340px;text-align:center;font-size:50px;font-weight:700;color:${C.gray};${vis(t,a+.9,T-.6,20)}">Responde nos comentários</div>`;}
 Object.assign(window.__engine,{meioCta,pergunta});
+// Fecho com UM pedido só (semana 4 em diante): tipo 'enviar' (aviãozinho) ou 'salvar' (marcador).
+const marcador=(c)=>`<svg width="170" height="220" viewBox="0 0 20 26"><path d="M2 1h16v24l-8-6-8 6z" fill="${c}"/></svg>`;
+function fecho(t,a,html,T,tipo){
+ if(tipo=='salvar')return title(t,a,T-.6,html,460,104)+`<div style="position:absolute;left:0;right:0;top:1080px;text-align:center;${pop(t,a+.4)}">${marcador(C.lime)}</div>`;
+ return dmCta(t,a,html,T);}
+Object.assign(window.__engine,{fecho});

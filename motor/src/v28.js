@@ -1,5 +1,5 @@
 // Reel 28 — Retrospectiva do seu ano de trabalho em 5 minutos (semana 4, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=35;
 const ask='"Aqui estão minhas anotações do ano: [COLE]. Monte uma retrospectiva: as 5 maiores entregas, o resultado de cada uma em número, o que aprendi e o que quero em 2027. Pergunte o que faltar em vez de inventar."';
 const soltas=['reunião cliente X — fechou?','relatório Q2 enviado','"migração feita!!"','treinei 2 pessoas novas','prazo do projeto Y'];
@@ -17,7 +17,6 @@ window.render=function(t){let h='';
   [['Avaliação',C.lime,17.6],['LinkedIn',C.blue,18.2],['Pedido de aumento',C.orange,18.8]].forEach(([s,c,a],i)=>{h+=`<div style="position:absolute;left:70px;top:${600+i*190}px;font-size:60px;${pop(t,a)}">${chip(s,c)}</div>`;});}
  if(t>=23&&t<29.2){h+=title(t,23.1,29.2,'Número <span style="color:'+C.red+'">chutado</span>,<br>corrija.',330,110);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:760px;padding:50px;font-size:48px;font-weight:600;line-height:1.35;${vis(t,23.7,29.2,30)}">Se ela inventar um resultado, troque pelo real. Quem vai ler é o seu gestor.</div>`;}
- if(t>=29)h+=pergunta(t,29.1,'Qual foi a sua<br>maior entrega<br>de <span class="hl">2026</span>?',TOTAL+1);
- h+=meioCta(t,21.6,23.1);
+ if(t>=29)h+=fecho(t,29.1,"<span class='hl'>Salva</span> pra fazer<br>antes da sua<br>avaliação.",TOTAL+1,"salvar");
  return frame(t,TOTAL,28,h);};
 window.TOTAL=TOTAL;

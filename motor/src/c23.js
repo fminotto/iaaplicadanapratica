@@ -9,5 +9,5 @@ S.push(`<div class="h" style="top:200px;font-size:88px">As <span class="hl">3 me
 S.push(K.prompt('O <span class="hl">pedido</span>','"Vou sair de férias de [DATA] a [DATA]. Minhas pendências: [COLE]. Escreva: 1) a resposta automática, curta, com quem procurar; 2) um e-mail de passagem pro [COLEGA], com status e próximo passo de cada item; 3) o que eu preciso fechar antes de sair."','',330));
 S.push(`<div class="h" style="top:200px;font-size:88px">A resposta<br><span class="hl">automática</span></div>`+K.abs(520,'',`<div class="card" style="padding:50px;font-size:46px;font-weight:500;line-height:1.4">"Estou de férias até 06/01. Contratos: fale com a Ana. Financeiro: com o Paulo. Respondo quando voltar."</div><div style="margin-top:24px;font-size:32px;color:${C.gray}">Exemplo fictício.</div>`));
 S.push(K.frase('Antes de<br><span style="color:'+C.orange+'">enviar</span>','Confira nomes e datas, tire o que for confidencial e avise o colega antes de colocar o nome dele na resposta automática.',112));
-S.push(K.cta('Quantos dias de<br>folga você vai<br><span class="hl">tirar</span>?','Responde nos comentários.','comentar'));
+S.push(K.cta('<span class="hl">Salva</span> pra usar<br>no último dia<br>antes das férias.','','salvar'));
 window.SLIDES=S; window.TEMA='férias com IA';

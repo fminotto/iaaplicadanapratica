@@ -1,5 +1,5 @@
 // Reel 24 — Mensagem de boas festas que não parece corrente (semana 4, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=35;
 const ask='"Escreva mensagens curtas de boas festas, em tom profissional e próximo. Pra cada pessoa, use o que eu lembro dela: [NOME: o que fizemos juntos este ano]. Máximo 3 linhas, sem clichê de Natal."';
 const ex=[['Equipe','"Ano puxado, e vocês seguraram o fechamento de março sem perder o humor. Obrigado. Boas festas!"',C.lime],['Cliente','"Obrigado pela parceria no projeto do novo site. Que 2027 venha com o mesmo ritmo."',C.blue]];
@@ -14,7 +14,6 @@ window.render=function(t){let h='';
   ex.forEach(([q,s,c],i)=>{h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${540+i*420}px;padding:40px 46px;border-color:${c};${vis(t,17.6+i*1.1,23.2,30)}"><div style="font-size:32px;font-weight:700;color:${c};margin-bottom:12px">${q}</div><div style="font-size:42px;font-weight:500;line-height:1.35">${s}</div></div>`;});}
  if(t>=23&&t<29.2){h+=title(t,23.1,29.2,'Leia em<br><span class="hl">voz alta</span>.',330,116);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:740px;padding:50px;font-size:48px;font-weight:600;line-height:1.35;${vis(t,23.7,29.2,30)}">Não soa como você? Peça: <span class="hl">"mais curto, do meu jeito"</span>.</div>`;}
- if(t>=29)h+=pergunta(t,29.1,'Pra quem você<br>vai mandar<br><span class="hl">a sua</span>?',TOTAL+1);
- h+=meioCta(t,21.6,23.1);
+ if(t>=29)h+=fecho(t,29.1,"Manda pra quem<br>vai escrever a<br><span class='hl'>mensagem da equipe</span>.",TOTAL+1,"enviar");
  return frame(t,TOTAL,24,h);};
 window.TOTAL=TOTAL;

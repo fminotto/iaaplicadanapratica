@@ -1,5 +1,5 @@
 // Reel 23 — Saindo de férias: resposta automática, passagem de bastão e pendências em 1 prompt (semana 4, gancho "resultado na tela").
-const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,meioCta,pergunta}=window.__engine;
+const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,chip,fecho}=window.__engine;
 const TOTAL=35;
 const tres=[['Resposta automática',C.lime],['Passagem de bastão pro colega',C.blue],['Lista do que fechar antes de sair',C.orange]];
 const ask='"Vou sair de férias de [DATA] a [DATA]. Minhas pendências: [COLE]. Escreva: 1) a resposta automática, curta, com quem procurar; 2) um e-mail de passagem pro [COLEGA], com status e próximo passo de cada item; 3) o que eu preciso fechar antes de sair."';
@@ -13,7 +13,6 @@ window.render=function(t){let h='';
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:700px;padding:50px;font-size:46px;font-weight:500;line-height:1.4;${vis(t,16.6,22.2,30)}">"Estou de férias até 06/01. Contratos: fale com a Ana. Financeiro: com o Paulo. Respondo quando voltar."<div style="margin-top:18px;font-size:30px;color:${C.gray}">exemplo fictício</div></div>`;}
  if(t>=22&&t<28.2){h+=title(t,22.1,28.2,'Antes de<br><span style="color:'+C.orange+'">enviar</span>',330,110);
   [['Confira nomes e datas',22.7],['Tire o que é confidencial',23.5]].forEach(([s,a],i)=>{h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${660+i*220}px;padding:40px 48px;border-color:${C.orange};font-size:50px;font-weight:700;${vis(t,a,28.2,30)}">${s}</div>`;});}
- if(t>=28)h+=pergunta(t,28.1,'Quantos dias de<br>folga você vai<br><span class="hl">tirar</span>?',TOTAL+1);
- h+=meioCta(t,20.6,22.1);
+ if(t>=28)h+=fecho(t,28.1,"Manda pro colega<br>que vai <span class='hl'>cobrir<br>suas férias</span>.",TOTAL+1,"enviar");
  return frame(t,TOTAL,23,h);};
 window.TOTAL=TOTAL;
