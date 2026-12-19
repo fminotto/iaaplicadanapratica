@@ -1,0 +1,59 @@
+{
+ "total": 35.09,
+ "mapa": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   2.253,
+   2.9
+  ],
+  [
+   6.062,
+   6.1
+  ],
+  [
+   17.418,
+   16.1
+  ],
+  [
+   24.538,
+   22.1
+  ],
+  [
+   29.57,
+   28.1
+  ],
+  [
+   35.09,
+   35
+  ]
+ ],
+ "falas": [
+  [
+   0.12,
+   "Isso levou quarenta segundos."
+  ],
+  [
+   2.373,
+   "Saindo de férias? Um prompt faz as três coisas."
+  ],
+  [
+   6.182,
+   "Cole suas pendências e peça: a resposta automática, com quem procurar. Um imêiu de passagem pro colega, com o status de cada item. E a lista do que fechar antes de sair."
+  ],
+  [
+   17.538,
+   "A resposta automática já vem curta, com o nome de quem resolve cada assunto. Curte, comenta e compartilha."
+  ],
+  [
+   24.658,
+   "Antes de enviar, confira nomes e datas, e tire o que for confidencial."
+  ],
+  [
+   29.69,
+   "Quantos dias de folga você vai tirar? Responde nos comentários."
+  ]
+ ]
+}

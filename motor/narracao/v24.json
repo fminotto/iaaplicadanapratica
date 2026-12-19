@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "Sua mensagem de fim de ano parece corrente?"},
+    {"de": 2.9, "ate": 8.1, "fala": "O segredo é uma lembrança real de cada pessoa."},
+    {"de": 8.1, "ate": 17.1, "fala": "Peça assim: escreva mensagens curtas de boas festas. Pra cada pessoa, use o que eu lembro dela, e o que fizemos juntos este ano. No máximo três linhas, sem clichê de Natal."},
+    {"de": 17.1, "ate": 23.1, "fala": "Sai uma mensagem diferente pra equipe, pro cliente e pro chefe. Curte, comenta e compartilha."},
+    {"de": 23.1, "ate": 29.1, "fala": "Leia em voz alta. Se não soa como você, peça: mais curto, do meu jeito."},
+    {"de": 29.1, "ate": 35, "fala": "Pra quem você vai mandar a sua? Responde nos comentários.", "final": true}
+  ]
+}

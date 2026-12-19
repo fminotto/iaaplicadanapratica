@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "Um jornal publicou dez livros que não existem."},
+    {"de": 2.9, "ate": 9.1, "fala": "Maio de dois mil e vinte e cinco. O Chicago Sun-Times e o Philadelphia Inquirer publicaram uma lista de leitura de verão com quinze livros. Só cinco eram reais."},
+    {"de": 9.1, "ate": 15.1, "fala": "Isabel Allende nunca escreveu Tidewater Dreams, descrito como o primeiro romance climático dela."},
+    {"de": 15.1, "ate": 21.1, "fala": "O autor da lista admitiu: usou i-á e não conferiu. Curte, comenta e compartilha."},
+    {"de": 21.1, "ate": 29.1, "fala": "A checagem de dez segundos: busque o título e o autor. Não achou em livraria nem no site da editora? Não existe."},
+    {"de": 29.1, "ate": 35, "fala": "Você confere o que a i-á te passa? Responde nos comentários.", "final": true}
+  ]
+}

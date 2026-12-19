@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "Isso levou quarenta segundos."},
+    {"de": 2.9, "ate": 6.1, "fala": "Saindo de férias? Um prompt faz as três coisas."},
+    {"de": 6.1, "ate": 16.1, "fala": "Cole suas pendências e peça: a resposta automática, com quem procurar. Um imêiu de passagem pro colega, com o status de cada item. E a lista do que fechar antes de sair."},
+    {"de": 16.1, "ate": 22.1, "fala": "A resposta automática já vem curta, com o nome de quem resolve cada assunto. Curte, comenta e compartilha."},
+    {"de": 22.1, "ate": 28.1, "fala": "Antes de enviar, confira nomes e datas, e tire o que for confidencial."},
+    {"de": 28.1, "ate": 35, "fala": "Quantos dias de folga você vai tirar? Responde nos comentários.", "final": true}
+  ]
+}

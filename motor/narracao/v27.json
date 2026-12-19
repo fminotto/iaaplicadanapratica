@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "Uma meta. Cinquenta e duas semanas."},
+    {"de": 2.9, "ate": 7.1, "fala": "Meta que não vira tarefa da semana fica no papel."},
+    {"de": 7.1, "ate": 16.1, "fala": "Peça assim: minha meta pra dois mil e vinte e sete é esta, e tenho tantas horas por semana. Quebre em metas por trimestre, e na tarefa de cada semana do primeiro trimestre. E diga o que fazer se eu atrasar."},
+    {"de": 16.1, "ate": 22.1, "fala": "A meta vira um plano, trimestre por trimestre, semana por semana. Curte, comenta e compartilha."},
+    {"de": 22.1, "ate": 28.1, "fala": "Hoje mesmo, ponha as treze primeiras semanas na agenda. E todo domingo, peça: atrasei, replaneje."},
+    {"de": 28.1, "ate": 35, "fala": "Qual a sua meta número um pra dois mil e vinte e sete? Responde nos comentários.", "final": true}
+  ]
+}

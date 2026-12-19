@@ -1,0 +1,10 @@
+{
+  "segmentos": [
+    {"de": 0, "ate": 2.9, "fala": "Seu ano de trabalho em cinco minutos."},
+    {"de": 2.9, "ate": 8.1, "fala": "Junte o que você já tem: imêius enviados, agenda, anotações e relatórios."},
+    {"de": 8.1, "ate": 17.1, "fala": "Cole na i-á e peça: monte uma retrospectiva com as cinco maiores entregas, o resultado de cada uma em número, o que aprendi, e o que quero no ano que vem. Pergunte o que faltar, em vez de inventar."},
+    {"de": 17.1, "ate": 23.1, "fala": "Serve pra avaliação, pro LinkedIn, e pro pedido de aumento. Curte, comenta e compartilha."},
+    {"de": 23.1, "ate": 29.1, "fala": "Se ela chutar um número, troque pelo real. Quem vai ler é o seu gestor."},
+    {"de": 29.1, "ate": 35, "fala": "Qual foi a sua maior entrega de dois mil e vinte e seis? Responde nos comentários.", "final": true}
+  ]
+}

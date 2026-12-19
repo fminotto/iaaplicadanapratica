@@ -1,0 +1,59 @@
+{
+ "total": 36.706,
+ "mapa": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   3.281,
+   2.9
+  ],
+  [
+   10.645,
+   10.1
+  ],
+  [
+   18.212,
+   17.1
+  ],
+  [
+   27.45,
+   23.1
+  ],
+  [
+   31.191,
+   28.1
+  ],
+  [
+   36.706,
+   34
+  ]
+ ],
+ "falas": [
+  [
+   0.12,
+   "Áudio de cinco minutos. Três linhas."
+  ],
+  [
+   3.401,
+   "Primeiro, tenha o texto do áudio: ative a transcrição de mensagens de voz nas configurações do WhatsApp, e copie."
+  ],
+  [
+   10.765,
+   "Cole na i-á e peça: resuma em três linhas. O que a pessoa quer, até quando, e o que eu preciso responder."
+  ],
+  [
+   18.332,
+   "Volta assim: quer o orçamento revisado, até sexta, e você responde se dá pra incluir o frete. Curte, comenta e compartilha."
+  ],
+  [
+   27.57,
+   "Serve também pra reunião gravada, aula e podcast."
+  ],
+  [
+   31.311,
+   "Qual o áudio mais longo que você já recebeu? Responde nos comentários."
+  ]
+ ]
+}
