@@ -5,9 +5,9 @@ const ask='"Minha meta pra 2027: [META]. Tenho [X] horas por semana. Quebre em m
 const sem=['Sem 1: escolher os 12 títulos','Sem 2: 20 páginas por dia','Sem 3: 1º livro até domingo','Sem 4: revisar o ritmo'];
 const tri=[['T1','3 livros',C.lime],['T2','3 livros',C.blue],['T3','3 livros',C.orange],['T4','3 livros',C.purple]];
 window.render=function(t){let h='';
- if(t<3){h+=title(t,.05,3,'ChatGPT, Gemini<br>ou Claude: 1 meta,<br><span class="hl">52 semanas</span>.',270,96);
-  h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:690px;padding:30px 44px;font-size:46px;font-weight:800;border-color:${C.lime};${vis(t,.2,null,20,.25)}">Ler 12 livros em 2027</div>`;
-  sem.forEach((s,i)=>{const a=.7+i*.25;h+=`<div style="position:absolute;left:110px;right:70px;top:${870+i*150}px;padding:26px 36px;border-radius:28px;background:${C.card};border:2px solid ${C.line};font-size:38px;font-weight:600;${vis(t,a,null,20,.25)}">${s}</div>`;});}
+ if(t<3){h+=title(t,-1,3,'Sua meta de 2027<br><span style="color:'+C.red+'">não cabe na<br>sua semana.</span>',280,108);
+  ['SEG','TER','QUA','QUI','SEX'].forEach((d,i)=>{h+=`<div style="position:absolute;left:${70+i*190}px;width:178px;top:740px;text-align:center;font-size:34px;font-weight:700;color:${C.gray}">${d}</div>`;['Reunião','E-mails','Relatório','Reunião'].forEach((s,j)=>{h+=`<div style="position:absolute;left:${70+i*190}px;width:178px;top:${800+j*125}px;height:113px;border-radius:18px;background:${C.card};border:2px solid ${C.line};display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:600;color:${C.gray}">${['Reunião','E-mails','Relatório','Prazo'][(i+j)%4]}</div>`;});});
+  const q=Math.abs(Math.sin(t*3.2));h+=`<div class="card" style="position:absolute;left:200px;right:200px;top:${1345+q*50}px;padding:30px;text-align:center;font-size:46px;font-weight:800;border-color:${C.red};background:${C.bg};transform:rotate(-3deg)">Ler 12 livros</div>`;h+=`<div style="position:absolute;left:0;right:0;top:1560px;text-align:center;font-size:40px;font-weight:700;color:${C.gray}">ChatGPT · Gemini · Claude</div>`;}
  if(t>=2.8&&t<7.2){h+=title(t,2.9,7.2,'Meta que não vira<br><span class="hl">tarefa da semana</span><br>fica no papel.',380,100);}
  if(t>=7&&t<16.2){h+=title(t,7.1,16.2,'Peça <span class="hl">assim:</span>',300,110);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:500px;padding:50px;border-color:${C.lime};font-size:46px;font-weight:500;line-height:1.4;${vis(t,7.4,16.2,40)}">${typed(ask,t,7.6,28)}${caret(t)}</div>`;}

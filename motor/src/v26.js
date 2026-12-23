@@ -4,8 +4,8 @@ const {C,clamp,lerp,easeOut,easeInOut,back,pr,vis,pop,typed,caret,frame,title,ch
 const TOTAL=35;
 const lista=[['Tidewater Dreams','Isabel Allende',1],['Dandelion Wine','Ray Bradbury',0],['The Rainmakers','Percival Everett',1],['Bonjour Tristesse','Françoise Sagan',0]];
 window.render=function(t){let h='';
- if(t<3){h+=title(t,.05,3,'<span class="hl" style="white-space:nowrap">Chicago Sun-Times:</span><br><span style="color:'+C.red+'">10 livros que<br>não existem</span>.',280,88);
-  lista.forEach(([a,b,f],i)=>{const s=.3+i*.25;h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:${800+i*170}px;padding:28px 40px;display:flex;justify-content:space-between;align-items:center;gap:20px;${f?'border-color:'+C.red:''};${vis(t,s,null,20,.25)}"><div><div style="font-size:42px;font-weight:700;${f&&t>s+.8?'text-decoration:line-through;color:'+C.red:''}">${a}</div><div style="font-size:30px;color:${C.gray}">${b}</div></div><div style="flex:none;font-size:28px;${pop(t,s+.8,.3)}">${f?chip('NÃO EXISTE',C.red):chip('REAL',C.lime)}</div></div>`;});}
+ if(t<3){h+=title(t,-1,3,'O jornal indicou<br>15 livros.<br><span style="color:'+C.red+'">10 não existiam.</span>',280,108);
+  for(let i=0;i<15;i++){const f=i>=5,k=f&&t>1+(i-5)*.09;h+=`<div style="position:absolute;left:${90+(i%5)*184}px;top:${740+Math.floor(i/5)*250}px;width:164px;height:222px;border-radius:12px 20px 20px 12px;background:${k?C.bg:[C.blue,C.purple,C.orange,C.lime,C.blue][(i*2)%5]};border:4px ${k?'dashed '+C.red:'solid transparent'};display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;color:${C.red}">${k?'✕':''}</div>`;}}
  if(t>=2.8&&t<9.2){h+=title(t,2.9,9.2,'Maio de 2025.',330,112);
   h+=`<div class="card" style="position:absolute;left:70px;right:70px;top:560px;padding:50px;font-size:48px;font-weight:600;line-height:1.35;${vis(t,3.5,9.2,30)}">Chicago Sun-Times e Philadelphia Inquirer: lista de leitura de verão com <span class="hl">15 livros</span>.</div>`;
   h+=`<div style="position:absolute;left:70px;right:70px;top:1040px;font-size:96px;font-weight:900;color:${C.red};${pop(t,5.6)}">Só 5 eram reais.</div>`;}

@@ -1,58 +1,58 @@
 {
- "total": 34.984,
+ "total": 34.691,
  "mapa": [
   [
    0.0,
    0.0
   ],
   [
-   4.782,
+   3.633,
    2.9
   ],
   [
-   8.554,
+   8.36,
    6.1
   ],
   [
-   19.715,
+   19.548,
    16.1
   ],
   [
-   24.441,
+   24.269,
    22.1
   ],
   [
-   29.464,
+   29.171,
    28.1
   ],
   [
-   34.984,
+   34.691,
    35
   ]
  ],
  "falas": [
   [
    0.12,
-   "ChatGPT, Gemini ou Claude: isso levou quarenta segundos."
+   "Suas férias começam. As mensagens não param."
   ],
   [
-   4.902,
-   "Saindo de férias? Um prompt faz as três coisas."
+   3.753,
+   "Um prompt no ChatGPT, Gemini ou Claude resolve antes de você sair."
   ],
   [
-   8.674,
+   8.48,
    "Cole suas pendências e peça: a resposta automática, com quem procurar. Um imêiu de passagem pro colega, com o status de cada item. E a lista do que fechar antes de sair."
   ],
   [
-   19.835,
+   19.668,
    "A resposta automática já vem curta, com o nome de quem resolve cada assunto."
   ],
   [
-   24.561,
+   24.389,
    "Antes de enviar, confira nomes e datas, e tire o que for confidencial."
   ],
   [
-   29.584,
+   29.291,
    "Manda pro colega que vai cobrir suas férias."
   ]
  ]
